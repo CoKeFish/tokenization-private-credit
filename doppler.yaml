@@ -1,0 +1,13 @@
+setup:
+  - project: impacta-studio
+    config: dev
+    path: .
+  - project: impacta-studio
+    config: dev_backoffice
+    path: apps/backoffice-tokenization
+  - project: impacta-studio
+    config: dev_core
+    path: apps/core
+  - project: impacta-studio
+    config: dev_investor
+    path: apps/investor-tokenization
