@@ -1,0 +1,3 @@
+setup:
+  - project: stellargive
+    config: dev
